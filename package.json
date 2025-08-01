@@ -1,0 +1,34 @@
+{
+  "name": "weeksound",
+  "version": "1.0.0",
+  "description": "Aplicación de recomendación musical basada en días de la semana y estado de ánimo",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "dev": "nodemon backend/server.js",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "setup-db": "psql -U postgres -f database/schema.sql",
+    "backup-db": "pg_dump -U postgres weeksound > backup_$(date +%Y%m%d_%H%M%S).sql"
+  },
+  "keywords": [
+    "música",
+    "recomendación",
+    "webapp",
+    "nodejs",
+    "postgresql"
+  ],
+  "author": "Triunix",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "bcrypt": "^5.1.1",
+    "body-parser": "^1.20.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^4.21.2",
+    "pg": "^8.16.3"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}

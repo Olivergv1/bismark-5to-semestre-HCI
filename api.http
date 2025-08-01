@@ -1,0 +1,32 @@
+###kskskks
+POST http://localhost:3000/api/auth/registro
+Content-Type: application/json
+
+{
+  "nombre": "Kevin", 
+  "email": "oswaldo@example.com", 
+  "password": "1234"
+}
+
+###usjjs
+POST http://localhost:3000/api/auth/login
+Content-Type: application/json
+
+{
+  "nombre": "Kevin", 
+  "email": "oswaldo@example.com", 
+  "password": "1234"
+}
+
+
+###jajjaj
+POST http://localhost:3000/api/encuesta/responder
+Content-Type: application/json
+
+{
+"edad":"12",
+"categoria":"pop",
+"estado_animo":"triste",
+"id_usuario": 1
+}
+

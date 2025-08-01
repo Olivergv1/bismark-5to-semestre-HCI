@@ -1,0 +1,227 @@
+body,
+html {
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  background: linear-gradient(135deg, #121212, #181818);
+  overflow: hidden;
+  font-family: 'Poppins', sans-serif;
+}
+
+.home-container {
+  font-family: 'Poppins', sans-serif;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+.content {
+  position: relative;
+  width: 100%;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+.content h1 {
+  position: absolute;
+  top: 10px;
+  left: 100px;
+  font-size: 2.8rem;
+  color: #ffffff;
+}
+
+.actions {
+  position: absolute;
+  top: 60px;
+  right: 40px;
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.link {
+  text-decoration: none;
+  color: #ffffff;
+  font-weight: 500;
+  border-bottom: 1px solid transparent;
+  transition: 0.3s;
+}
+
+.link:hover {
+  border-bottom: 1px solid #818080;
+}
+
+.signin-btn {
+  padding: 10px 18px;
+  background-color: #1db954;
+  border: none;
+  border-radius: 6px;
+  color: #ffffff;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.logo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.logo svg {
+  margin-left: 150px;
+  margin-top: 75px;
+  animation: pulseGlow 3s infinite ease-in-out;
+}
+
+@keyframes pulseGlow {
+  0%,
+  100% {
+    filter: drop-shadow(0 0 6px #58e5bb);
+    transform: scale(1);
+  }
+  50% {
+    filter: drop-shadow(0 0 15px #7effd4);
+    transform: scale(1.05);
+  }
+}
+
+.description {
+  font-size: 32px;
+  width: 50%;
+  margin-left: 130px;
+  margin-top: 250px;
+  color: #ffffff;
+  span {
+    color: #f78a8a;
+    font-weight: bold;
+  }
+}
+
+.dropdown {
+  position: relative;
+}
+
+.login-form {
+  position: absolute;
+  top: 50px;
+  right: 0;
+  z-index: 10;
+  margin-top: 10px;
+  background-color: rgba(255, 255, 255, 0.04);
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+  animation: slideIn 0.4s ease;
+  width: 280px;
+  display: none;
+  transition: all 0.3s ease;
+}
+
+@keyframes slideIn {
+  login-form {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.login-form input {
+  width: 91%;
+  padding: 10px 12px;
+  margin-bottom: 12px;
+  border: 1px solid #d6d6d6;
+  border-radius: 10px;
+  font-size: 0.95rem;
+  background-color: rgba(119, 117, 117, 0.1);
+  color: #ffffff;
+  outline: none;
+  transition: 0.3s;
+}
+
+.login-form input::placeholder {
+  color: #dfdfdf;
+}
+
+.login-form input:focus {
+  border: 1px solid #1781b3;
+}
+
+.login-form button {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  background-color: #1db954;
+  color: #ffffff;
+  transition: background 0.3s ease;
+}
+
+.login-form button:disabled {
+  background-color: #1db954;
+  opacity: 0.6;
+  color: #ffffff;
+  cursor: not-allowed;
+}
+
+.footer {
+  margin-top: 10px;
+  font-size: 0.85rem;
+  color: #ffffff;
+}
+
+.footer a {
+  color: #1db954;
+  text-decoration: none;
+}
+
+.footer a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+  .content h1 {
+    font-size: 2rem;
+    top: 20px;
+    left: 20px;
+  }
+
+  .actions {
+    top: 20px;
+    right: 20px;
+    flex-direction: column;
+    align-items: flex-end;
+  }
+
+  .description {
+    font-size: 1rem;
+  }
+
+  .login-form {
+    width: 100%;
+    max-width: 300px;
+  }
+}
+
+.login-form.active {
+  display: block;
+}
+
+.dropdown .signin-btn {
+  cursor: pointer;
+}
